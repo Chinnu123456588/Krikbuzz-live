@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+.DS_Store
+
+project_audit.txt
+
+# Backup files
+*.backup.*
+*.backup
+*-backup.*
+*.encoding-backup
